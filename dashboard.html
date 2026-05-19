@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Panadería - Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="sidebar-wrapper d-flex flex-column flex-shrink-0 p-3 bg-white shadow-sm" id="sidebarMenu">
+        <a href="#" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-dark text-decoration-none px-2">
+            <i class="bi bi-shop fs-3 text-primary me-2"></i>
+            <span class="fs-2 script-font text-primary">La Panadería</span>
+        </a>
+        <hr>
+        <ul class="nav nav-pills flex-column mb-auto gap-1">
+            <li class="nav-item">
+                <a href="#" class="nav-link active" data-view="inicio">
+                    <i class="bi bi-house-door me-2"></i> Inicio
+                </a>
+            </li>
+            <li>
+                <a href="#" class="nav-link link-dark" data-view="financiero">
+                    <i class="bi bi-currency-dollar me-2"></i> Financiero
+                </a>
+            </li>
+            <li>
+                <a href="#" class="nav-link link-dark" data-view="recetas">
+                    <i class="bi bi-journal-text me-2"></i> Recetas (Productos)
+                </a>
+            </li>
+        </ul>
+        <hr>
+        <ul class="nav nav-pills flex-column gap-1">
+            <li>
+                <a href="#" class="nav-link text-danger" id="logoutBtn">
+                    <i class="bi bi-box-arrow-right me-2"></i> Cerrar Sesión
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <div class="content-wrapper bg-light">
+        <header class="top-header bg-white shadow-sm px-4 py-3 d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center">
+                <button class="btn btn-light d-md-none border-0 me-3" id="sidebarToggle">
+                    <i class="bi bi-list fs-4"></i>
+                </button>
+                <div id="headerTitle" class="fs-5 fw-semibold text-secondary">Panel Principal</div>
+            </div>
+            
+            <div class="d-flex align-items-center gap-4">
+                <div class="text-muted d-none d-lg-block" id="currentDateDisplay"></div>
+                <div class="d-flex align-items-center gap-2 border-start ps-4">
+                    <div class="text-end d-none d-sm-block">
+                        <div class="fw-bold fs-6 mb-0 lh-1" id="userNameDisplay">Cargando...</div>
+                        <small class="text-muted" id="userRoleDisplay">Rol</small>
+                    </div>
+                    <div class="avatar-circle bg-primary text-white fw-bold d-flex justify-content-center align-items-center rounded-circle" style="width: 40px; height: 40px; font-size: 1.2rem;" id="userInitials">A</div>
+                </div>
+            </div>
+        </header>
+
+        <main class="p-4" id="mainAppContainer">
+            <!-- Dynamic Content Container -->
+        </main>
+    </div>
+
+    <!-- Modal Formulario Genérico -->
+    <div class="modal fade" id="formModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header bg-light border-0">
+                    <h5 class="modal-title fw-bold" id="formModalTitle">Título</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4" id="formModalBody">
+                    <!-- Form content goes here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
